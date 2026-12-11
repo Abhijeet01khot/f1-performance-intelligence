@@ -1,0 +1,121 @@
+season,round_number,race_name,driver_code,first_name,last_name,constructor_name,grid_position,finish_position,points,laps_completed,status
+2025,2,Chinese Grand Prix,HAM,Lewis,Hamilton,Ferrari,1,1,8.0,19,Finished
+2025,2,Chinese Grand Prix,PIA,Oscar,Piastri,McLaren,3,2,7.0,19,Finished
+2025,2,Chinese Grand Prix,VER,Max,Verstappen,Red Bull,2,3,6.0,19,Finished
+2025,2,Chinese Grand Prix,RUS,George,Russell,Mercedes,5,4,5.0,19,Finished
+2025,2,Chinese Grand Prix,LEC,Charles,Leclerc,Ferrari,4,5,4.0,19,Finished
+2025,2,Chinese Grand Prix,TSU,Yuki,Tsunoda,RB F1 Team,8,6,3.0,19,Finished
+2025,2,Chinese Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,7,7,2.0,19,Finished
+2025,2,Chinese Grand Prix,NOR,Lando,Norris,McLaren,6,8,1.0,19,Finished
+2025,2,Chinese Grand Prix,STR,Lance,Stroll,Aston Martin,10,9,0.0,19,Finished
+2025,2,Chinese Grand Prix,ALO,Fernando,Alonso,Aston Martin,11,10,0.0,19,Finished
+2025,2,Chinese Grand Prix,ALB,Alexander,Albon,Williams,9,11,0.0,19,Finished
+2025,2,Chinese Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,17,12,0.0,19,Finished
+2025,2,Chinese Grand Prix,HAD,Isack,Hadjar,RB F1 Team,15,13,0.0,19,Finished
+2025,2,Chinese Grand Prix,LAW,Liam,Lawson,Red Bull,19,14,0.0,19,Finished
+2025,2,Chinese Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,12,15,0.0,19,Finished
+2025,2,Chinese Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,18,16,0.0,19,Finished
+2025,2,Chinese Grand Prix,SAI,Carlos,Sainz,Williams,13,17,0.0,19,Finished
+2025,2,Chinese Grand Prix,BOR,Gabriel,Bortoleto,Sauber,14,18,0.0,19,Finished
+2025,2,Chinese Grand Prix,HUL,Nico,Hülkenberg,Sauber,20,19,0.0,19,Finished
+2025,2,Chinese Grand Prix,DOO,Jack,Doohan,Alpine F1 Team,16,20,0.0,19,Finished
+2025,6,Miami Grand Prix,NOR,Lando,Norris,McLaren,3,1,8.0,18,Finished
+2025,6,Miami Grand Prix,PIA,Oscar,Piastri,McLaren,2,2,7.0,18,Finished
+2025,6,Miami Grand Prix,HAM,Lewis,Hamilton,Ferrari,7,3,6.0,18,Finished
+2025,6,Miami Grand Prix,RUS,George,Russell,Mercedes,5,4,5.0,18,Finished
+2025,6,Miami Grand Prix,STR,Lance,Stroll,Aston Martin,16,5,4.0,18,Finished
+2025,6,Miami Grand Prix,TSU,Yuki,Tsunoda,Red Bull,20,6,3.0,18,Finished
+2025,6,Miami Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,1,7,2.0,18,Finished
+2025,6,Miami Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,13,8,1.0,18,Finished
+2025,6,Miami Grand Prix,HUL,Nico,Hülkenberg,Sauber,11,9,0.0,18,Finished
+2025,6,Miami Grand Prix,HAD,Isack,Hadjar,RB F1 Team,9,10,0.0,18,Finished
+2025,6,Miami Grand Prix,ALB,Alexander,Albon,Williams,8,11,0.0,18,Finished
+2025,6,Miami Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,12,12,0.0,18,Finished
+2025,6,Miami Grand Prix,LAW,Liam,Lawson,RB F1 Team,14,13,0.0,18,Finished
+2025,6,Miami Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,19,14,0.0,18,Finished
+2025,6,Miami Grand Prix,BOR,Gabriel,Bortoleto,Sauber,18,15,0.0,18,Finished
+2025,6,Miami Grand Prix,DOO,Jack,Doohan,Alpine F1 Team,17,16,0.0,18,Finished
+2025,6,Miami Grand Prix,VER,Max,Verstappen,Red Bull,4,17,0.0,18,Finished
+2025,6,Miami Grand Prix,ALO,Fernando,Alonso,Aston Martin,10,18,0.0,13,Retired
+2025,6,Miami Grand Prix,SAI,Carlos,Sainz,Williams,15,19,0.0,12,Retired
+2025,6,Miami Grand Prix,LEC,Charles,Leclerc,Ferrari,6,20,0.0,0,Retired
+2025,13,Belgian Grand Prix,VER,Max,Verstappen,Red Bull,2,1,8.0,15,Finished
+2025,13,Belgian Grand Prix,PIA,Oscar,Piastri,McLaren,1,2,7.0,15,Finished
+2025,13,Belgian Grand Prix,NOR,Lando,Norris,McLaren,3,3,6.0,15,Finished
+2025,13,Belgian Grand Prix,LEC,Charles,Leclerc,Ferrari,4,4,5.0,15,Finished
+2025,13,Belgian Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,5,5,4.0,15,Finished
+2025,13,Belgian Grand Prix,SAI,Carlos,Sainz,Williams,6,6,3.0,15,Finished
+2025,13,Belgian Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,7,7,2.0,15,Finished
+2025,13,Belgian Grand Prix,HAD,Isack,Hadjar,RB F1 Team,9,8,1.0,15,Finished
+2025,13,Belgian Grand Prix,BOR,Gabriel,Bortoleto,Sauber,10,9,0.0,15,Finished
+2025,13,Belgian Grand Prix,LAW,Liam,Lawson,RB F1 Team,11,10,0.0,15,Finished
+2025,13,Belgian Grand Prix,TSU,Yuki,Tsunoda,Red Bull,12,11,0.0,15,Finished
+2025,13,Belgian Grand Prix,RUS,George,Russell,Mercedes,13,12,0.0,15,Finished
+2025,13,Belgian Grand Prix,STR,Lance,Stroll,Aston Martin,15,13,0.0,15,Finished
+2025,13,Belgian Grand Prix,ALO,Fernando,Alonso,Aston Martin,14,14,0.0,15,Finished
+2025,13,Belgian Grand Prix,HAM,Lewis,Hamilton,Ferrari,18,15,0.0,15,Finished
+2025,13,Belgian Grand Prix,ALB,Alexander,Albon,Williams,16,16,0.0,15,Finished
+2025,13,Belgian Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,19,17,0.0,15,Finished
+2025,13,Belgian Grand Prix,HUL,Nico,Hülkenberg,Sauber,17,18,0.0,15,Finished
+2025,13,Belgian Grand Prix,COL,Franco,Colapinto,Alpine F1 Team,20,19,0.0,15,Finished
+2025,13,Belgian Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,8,20,0.0,12,Retired
+2025,19,United States Grand Prix,VER,Max,Verstappen,Red Bull,1,1,8.0,19,Finished
+2025,19,United States Grand Prix,RUS,George,Russell,Mercedes,5,2,7.0,19,Finished
+2025,19,United States Grand Prix,SAI,Carlos,Sainz,Williams,7,3,6.0,19,Finished
+2025,19,United States Grand Prix,HAM,Lewis,Hamilton,Ferrari,8,4,5.0,19,Finished
+2025,19,United States Grand Prix,LEC,Charles,Leclerc,Ferrari,10,5,4.0,19,Finished
+2025,19,United States Grand Prix,ALB,Alexander,Albon,Williams,9,6,3.0,19,Finished
+2025,19,United States Grand Prix,TSU,Yuki,Tsunoda,Red Bull,18,7,2.0,19,Finished
+2025,19,United States Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,11,8,1.0,19,Finished
+2025,19,United States Grand Prix,LAW,Liam,Lawson,RB F1 Team,15,9,0.0,19,Finished
+2025,19,United States Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,13,10,0.0,19,Finished
+2025,19,United States Grand Prix,BOR,Gabriel,Bortoleto,Sauber,20,11,0.0,19,Finished
+2025,19,United States Grand Prix,HAD,Isack,Hadjar,RB F1 Team,12,12,0.0,19,Finished
+2025,19,United States Grand Prix,HUL,Nico,Hülkenberg,Sauber,4,13,0.0,19,Finished
+2025,19,United States Grand Prix,COL,Franco,Colapinto,Alpine F1 Team,17,14,0.0,19,Finished
+2025,19,United States Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,16,15,0.0,19,Finished
+2025,19,United States Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,19,16,0.0,15,Retired
+2025,19,United States Grand Prix,STR,Lance,Stroll,Aston Martin,14,17,0.0,15,Retired
+2025,19,United States Grand Prix,NOR,Lando,Norris,McLaren,2,18,0.0,0,Retired
+2025,19,United States Grand Prix,PIA,Oscar,Piastri,McLaren,3,19,0.0,0,Retired
+2025,19,United States Grand Prix,ALO,Fernando,Alonso,Aston Martin,6,20,0.0,0,Retired
+2025,21,São Paulo Grand Prix,NOR,Lando,Norris,McLaren,1,1,8.0,24,Finished
+2025,21,São Paulo Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,2,2,7.0,24,Finished
+2025,21,São Paulo Grand Prix,RUS,George,Russell,Mercedes,4,3,6.0,24,Finished
+2025,21,São Paulo Grand Prix,VER,Max,Verstappen,Red Bull,6,4,5.0,24,Finished
+2025,21,São Paulo Grand Prix,LEC,Charles,Leclerc,Ferrari,8,5,4.0,24,Finished
+2025,21,São Paulo Grand Prix,ALO,Fernando,Alonso,Aston Martin,5,6,3.0,24,Finished
+2025,21,São Paulo Grand Prix,HAM,Lewis,Hamilton,Ferrari,11,7,2.0,24,Finished
+2025,21,São Paulo Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,13,8,1.0,24,Finished
+2025,21,São Paulo Grand Prix,STR,Lance,Stroll,Aston Martin,7,9,0.0,24,Finished
+2025,21,São Paulo Grand Prix,HAD,Isack,Hadjar,RB F1 Team,9,10,0.0,24,Finished
+2025,21,São Paulo Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,18,11,0.0,24,Finished
+2025,21,São Paulo Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,15,12,0.0,24,Finished
+2025,21,São Paulo Grand Prix,TSU,Yuki,Tsunoda,Red Bull,19,13,0.0,24,Finished
+2025,21,São Paulo Grand Prix,SAI,Carlos,Sainz,Williams,20,14,0.0,24,Finished
+2025,21,São Paulo Grand Prix,HUL,Nico,Hülkenberg,Sauber,10,15,0.0,24,Finished
+2025,21,São Paulo Grand Prix,LAW,Liam,Lawson,RB F1 Team,17,16,0.0,24,Finished
+2025,21,São Paulo Grand Prix,ALB,Alexander,Albon,Williams,12,17,0.0,24,Finished
+2025,21,São Paulo Grand Prix,BOR,Gabriel,Bortoleto,Sauber,14,18,0.0,23,Retired
+2025,21,São Paulo Grand Prix,PIA,Oscar,Piastri,McLaren,3,19,0.0,5,Retired
+2025,21,São Paulo Grand Prix,COL,Franco,Colapinto,Alpine F1 Team,16,20,0.0,5,Retired
+2025,23,Qatar Grand Prix,PIA,Oscar,Piastri,McLaren,1,1,8.0,19,Finished
+2025,23,Qatar Grand Prix,RUS,George,Russell,Mercedes,2,2,7.0,19,Finished
+2025,23,Qatar Grand Prix,NOR,Lando,Norris,McLaren,3,3,6.0,19,Finished
+2025,23,Qatar Grand Prix,VER,Max,Verstappen,Red Bull,6,4,5.0,19,Finished
+2025,23,Qatar Grand Prix,TSU,Yuki,Tsunoda,Red Bull,5,5,4.0,19,Finished
+2025,23,Qatar Grand Prix,ANT,Andrea Kimi,Antonelli,Mercedes,7,6,3.0,19,Finished
+2025,23,Qatar Grand Prix,ALO,Fernando,Alonso,Aston Martin,4,7,2.0,19,Finished
+2025,23,Qatar Grand Prix,SAI,Carlos,Sainz,Williams,8,8,1.0,19,Finished
+2025,23,Qatar Grand Prix,HAD,Isack,Hadjar,RB F1 Team,11,9,0.0,19,Finished
+2025,23,Qatar Grand Prix,ALB,Alexander,Albon,Williams,10,10,0.0,19,Finished
+2025,23,Qatar Grand Prix,BOR,Gabriel,Bortoleto,Sauber,13,11,0.0,19,Finished
+2025,23,Qatar Grand Prix,BEA,Oliver,Bearman,Haas F1 Team,12,12,0.0,19,Finished
+2025,23,Qatar Grand Prix,LEC,Charles,Leclerc,Ferrari,9,13,0.0,19,Finished
+2025,23,Qatar Grand Prix,LAW,Liam,Lawson,RB F1 Team,16,14,0.0,19,Finished
+2025,23,Qatar Grand Prix,OCO,Esteban,Ocon,Haas F1 Team,15,15,0.0,19,Finished
+2025,23,Qatar Grand Prix,HUL,Nico,Hülkenberg,Sauber,14,16,0.0,19,Finished
+2025,23,Qatar Grand Prix,HAM,Lewis,Hamilton,Ferrari,18,17,0.0,19,Finished
+2025,23,Qatar Grand Prix,GAS,Pierre,Gasly,Alpine F1 Team,19,18,0.0,19,Finished
+2025,23,Qatar Grand Prix,STR,Lance,Stroll,Aston Martin,17,19,0.0,19,Finished
+2025,23,Qatar Grand Prix,COL,Franco,Colapinto,Alpine F1 Team,20,20,0.0,19,Finished

@@ -1,0 +1,480 @@
+season,round_number,race_name,race_date,driver_code,driver_number,first_name,last_name,constructor_name,qualifying_position,q1_time,q2_time,q3_time
+2025,1,Australian Grand Prix,2025-03-16,NOR,1,Lando,Norris,McLaren,1,1:15.912,1:15.415,1:15.096
+2025,1,Australian Grand Prix,2025-03-16,PIA,81,Oscar,Piastri,McLaren,2,1:16.062,1:15.468,1:15.180
+2025,1,Australian Grand Prix,2025-03-16,VER,3,Max,Verstappen,Red Bull,3,1:16.018,1:15.565,1:15.481
+2025,1,Australian Grand Prix,2025-03-16,RUS,63,George,Russell,Mercedes,4,1:15.971,1:15.798,1:15.546
+2025,1,Australian Grand Prix,2025-03-16,TSU,22,Yuki,Tsunoda,RB F1 Team,5,1:16.225,1:16.009,1:15.670
+2025,1,Australian Grand Prix,2025-03-16,ALB,23,Alexander,Albon,Williams,6,1:16.245,1:16.017,1:15.737
+2025,1,Australian Grand Prix,2025-03-16,LEC,16,Charles,Leclerc,Ferrari,7,1:16.029,1:15.827,1:15.755
+2025,1,Australian Grand Prix,2025-03-16,HAM,44,Lewis,Hamilton,Ferrari,8,1:16.213,1:15.919,1:15.973
+2025,1,Australian Grand Prix,2025-03-16,GAS,10,Pierre,Gasly,Alpine F1 Team,9,1:16.328,1:16.112,1:15.980
+2025,1,Australian Grand Prix,2025-03-16,SAI,55,Carlos,Sainz,Williams,10,1:16.360,1:15.931,1:16.062
+2025,1,Australian Grand Prix,2025-03-16,HAD,6,Isack,Hadjar,RB F1 Team,11,1:16.354,1:16.175,
+2025,1,Australian Grand Prix,2025-03-16,ALO,14,Fernando,Alonso,Aston Martin,12,1:16.288,1:16.453,
+2025,1,Australian Grand Prix,2025-03-16,STR,18,Lance,Stroll,Aston Martin,13,1:16.369,1:16.483,
+2025,1,Australian Grand Prix,2025-03-16,DOO,7,Jack,Doohan,Alpine F1 Team,14,1:16.315,1:16.863,
+2025,1,Australian Grand Prix,2025-03-16,BOR,5,Gabriel,Bortoleto,Sauber,15,1:16.516,1:17.520,
+2025,1,Australian Grand Prix,2025-03-16,ANT,12,Andrea Kimi,Antonelli,Mercedes,16,1:16.525,,
+2025,1,Australian Grand Prix,2025-03-16,HUL,27,Nico,Hülkenberg,Sauber,17,1:16.579,,
+2025,1,Australian Grand Prix,2025-03-16,LAW,30,Liam,Lawson,Red Bull,18,1:17.094,,
+2025,1,Australian Grand Prix,2025-03-16,OCO,31,Esteban,Ocon,Haas F1 Team,19,1:17.147,,
+2025,1,Australian Grand Prix,2025-03-16,BEA,87,Oliver,Bearman,Haas F1 Team,20,,,
+2025,2,Chinese Grand Prix,2025-03-23,PIA,81,Oscar,Piastri,McLaren,1,1:31.591,1:31.200,1:30.641
+2025,2,Chinese Grand Prix,2025-03-23,RUS,63,George,Russell,Mercedes,2,1:31.295,1:31.307,1:30.723
+2025,2,Chinese Grand Prix,2025-03-23,NOR,1,Lando,Norris,McLaren,3,1:30.983,1:30.787,1:30.793
+2025,2,Chinese Grand Prix,2025-03-23,VER,3,Max,Verstappen,Red Bull,4,1:31.424,1:31.142,1:30.817
+2025,2,Chinese Grand Prix,2025-03-23,HAM,44,Lewis,Hamilton,Ferrari,5,1:31.690,1:31.501,1:30.927
+2025,2,Chinese Grand Prix,2025-03-23,LEC,16,Charles,Leclerc,Ferrari,6,1:31.579,1:31.450,1:31.021
+2025,2,Chinese Grand Prix,2025-03-23,HAD,6,Isack,Hadjar,RB F1 Team,7,1:31.162,1:31.253,1:31.079
+2025,2,Chinese Grand Prix,2025-03-23,ANT,12,Andrea Kimi,Antonelli,Mercedes,8,1:31.676,1:31.590,1:31.103
+2025,2,Chinese Grand Prix,2025-03-23,TSU,22,Yuki,Tsunoda,RB F1 Team,9,1:31.238,1:31.260,1:31.638
+2025,2,Chinese Grand Prix,2025-03-23,ALB,23,Alexander,Albon,Williams,10,1:31.503,1:31.595,1:31.706
+2025,2,Chinese Grand Prix,2025-03-23,OCO,31,Esteban,Ocon,Haas F1 Team,11,1:31.876,1:31.625,
+2025,2,Chinese Grand Prix,2025-03-23,HUL,27,Nico,Hülkenberg,Sauber,12,1:31.921,1:31.632,
+2025,2,Chinese Grand Prix,2025-03-23,ALO,14,Fernando,Alonso,Aston Martin,13,1:31.719,1:31.688,
+2025,2,Chinese Grand Prix,2025-03-23,STR,18,Lance,Stroll,Aston Martin,14,1:31.923,1:31.773,
+2025,2,Chinese Grand Prix,2025-03-23,SAI,55,Carlos,Sainz,Williams,15,1:31.628,1:31.840,
+2025,2,Chinese Grand Prix,2025-03-23,GAS,10,Pierre,Gasly,Alpine F1 Team,16,1:31.992,,
+2025,2,Chinese Grand Prix,2025-03-23,BEA,87,Oliver,Bearman,Haas F1 Team,17,1:32.018,,
+2025,2,Chinese Grand Prix,2025-03-23,DOO,7,Jack,Doohan,Alpine F1 Team,18,1:32.092,,
+2025,2,Chinese Grand Prix,2025-03-23,BOR,5,Gabriel,Bortoleto,Sauber,19,1:32.141,,
+2025,2,Chinese Grand Prix,2025-03-23,LAW,30,Liam,Lawson,Red Bull,20,1:32.174,,
+2025,3,Japanese Grand Prix,2025-04-06,VER,3,Max,Verstappen,Red Bull,1,1:27.943,1:27.502,1:26.983
+2025,3,Japanese Grand Prix,2025-04-06,NOR,1,Lando,Norris,McLaren,2,1:27.845,1:27.146,1:26.995
+2025,3,Japanese Grand Prix,2025-04-06,PIA,81,Oscar,Piastri,McLaren,3,1:27.687,1:27.507,1:27.027
+2025,3,Japanese Grand Prix,2025-04-06,LEC,16,Charles,Leclerc,Ferrari,4,1:27.920,1:27.555,1:27.299
+2025,3,Japanese Grand Prix,2025-04-06,RUS,63,George,Russell,Mercedes,5,1:27.843,1:27.400,1:27.318
+2025,3,Japanese Grand Prix,2025-04-06,ANT,12,Andrea Kimi,Antonelli,Mercedes,6,1:27.968,1:27.639,1:27.555
+2025,3,Japanese Grand Prix,2025-04-06,HAD,6,Isack,Hadjar,RB F1 Team,7,1:28.278,1:27.775,1:27.569
+2025,3,Japanese Grand Prix,2025-04-06,HAM,44,Lewis,Hamilton,Ferrari,8,1:27.942,1:27.610,1:27.610
+2025,3,Japanese Grand Prix,2025-04-06,ALB,23,Alexander,Albon,Williams,9,1:28.218,1:27.783,1:27.615
+2025,3,Japanese Grand Prix,2025-04-06,BEA,87,Oliver,Bearman,Haas F1 Team,10,1:28.228,1:27.711,1:27.867
+2025,3,Japanese Grand Prix,2025-04-06,GAS,10,Pierre,Gasly,Alpine F1 Team,11,1:28.186,1:27.822,
+2025,3,Japanese Grand Prix,2025-04-06,SAI,55,Carlos,Sainz,Williams,12,1:28.209,1:27.836,
+2025,3,Japanese Grand Prix,2025-04-06,ALO,14,Fernando,Alonso,Aston Martin,13,1:28.337,1:27.897,
+2025,3,Japanese Grand Prix,2025-04-06,LAW,30,Liam,Lawson,RB F1 Team,14,1:28.554,1:27.906,
+2025,3,Japanese Grand Prix,2025-04-06,TSU,22,Yuki,Tsunoda,Red Bull,15,1:27.967,1:28.000,
+2025,3,Japanese Grand Prix,2025-04-06,HUL,27,Nico,Hülkenberg,Sauber,16,1:28.570,,
+2025,3,Japanese Grand Prix,2025-04-06,BOR,5,Gabriel,Bortoleto,Sauber,17,1:28.622,,
+2025,3,Japanese Grand Prix,2025-04-06,OCO,31,Esteban,Ocon,Haas F1 Team,18,1:28.696,,
+2025,3,Japanese Grand Prix,2025-04-06,DOO,7,Jack,Doohan,Alpine F1 Team,19,1:28.877,,
+2025,3,Japanese Grand Prix,2025-04-06,STR,18,Lance,Stroll,Aston Martin,20,1:29.271,,
+2025,4,Bahrain Grand Prix,2025-04-13,PIA,81,Oscar,Piastri,McLaren,1,1:31.392,1:30.454,1:29.841
+2025,4,Bahrain Grand Prix,2025-04-13,RUS,63,George,Russell,Mercedes,2,1:31.494,1:30.664,1:30.009
+2025,4,Bahrain Grand Prix,2025-04-13,LEC,16,Charles,Leclerc,Ferrari,3,1:31.454,1:30.724,1:30.175
+2025,4,Bahrain Grand Prix,2025-04-13,ANT,12,Andrea Kimi,Antonelli,Mercedes,4,1:31.415,1:30.716,1:30.213
+2025,4,Bahrain Grand Prix,2025-04-13,GAS,10,Pierre,Gasly,Alpine F1 Team,5,1:31.462,1:30.643,1:30.216
+2025,4,Bahrain Grand Prix,2025-04-13,NOR,1,Lando,Norris,McLaren,6,1:31.107,1:30.560,1:30.267
+2025,4,Bahrain Grand Prix,2025-04-13,VER,3,Max,Verstappen,Red Bull,7,1:31.303,1:31.019,1:30.423
+2025,4,Bahrain Grand Prix,2025-04-13,SAI,55,Carlos,Sainz,Williams,8,1:31.591,1:30.844,1:30.680
+2025,4,Bahrain Grand Prix,2025-04-13,HAM,44,Lewis,Hamilton,Ferrari,9,1:31.219,1:31.009,1:30.772
+2025,4,Bahrain Grand Prix,2025-04-13,TSU,22,Yuki,Tsunoda,Red Bull,10,1:31.751,1:31.228,1:31.303
+2025,4,Bahrain Grand Prix,2025-04-13,DOO,7,Jack,Doohan,Alpine F1 Team,11,1:31.414,1:31.245,
+2025,4,Bahrain Grand Prix,2025-04-13,HAD,6,Isack,Hadjar,RB F1 Team,12,1:31.591,1:31.271,
+2025,4,Bahrain Grand Prix,2025-04-13,ALO,14,Fernando,Alonso,Aston Martin,13,1:31.634,1:31.886,
+2025,4,Bahrain Grand Prix,2025-04-13,OCO,31,Esteban,Ocon,Haas F1 Team,14,1:31.594,,
+2025,4,Bahrain Grand Prix,2025-04-13,ALB,23,Alexander,Albon,Williams,15,1:32.040,,
+2025,4,Bahrain Grand Prix,2025-04-13,HUL,27,Nico,Hülkenberg,Sauber,16,1:32.067,,
+2025,4,Bahrain Grand Prix,2025-04-13,LAW,30,Liam,Lawson,RB F1 Team,17,1:32.165,,
+2025,4,Bahrain Grand Prix,2025-04-13,BOR,5,Gabriel,Bortoleto,Sauber,18,1:32.186,,
+2025,4,Bahrain Grand Prix,2025-04-13,STR,18,Lance,Stroll,Aston Martin,19,1:32.283,,
+2025,4,Bahrain Grand Prix,2025-04-13,BEA,87,Oliver,Bearman,Haas F1 Team,20,1:32.373,,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,VER,3,Max,Verstappen,Red Bull,1,1:27.778,1:27.529,1:27.294
+2025,5,Saudi Arabian Grand Prix,2025-04-20,PIA,81,Oscar,Piastri,McLaren,2,1:27.901,1:27.545,1:27.304
+2025,5,Saudi Arabian Grand Prix,2025-04-20,RUS,63,George,Russell,Mercedes,3,1:28.282,1:27.599,1:27.407
+2025,5,Saudi Arabian Grand Prix,2025-04-20,LEC,16,Charles,Leclerc,Ferrari,4,1:28.552,1:27.866,1:27.670
+2025,5,Saudi Arabian Grand Prix,2025-04-20,ANT,12,Andrea Kimi,Antonelli,Mercedes,5,1:28.128,1:27.798,1:27.866
+2025,5,Saudi Arabian Grand Prix,2025-04-20,SAI,55,Carlos,Sainz,Williams,6,1:28.354,1:28.024,1:28.164
+2025,5,Saudi Arabian Grand Prix,2025-04-20,HAM,44,Lewis,Hamilton,Ferrari,7,1:28.372,1:28.102,1:28.201
+2025,5,Saudi Arabian Grand Prix,2025-04-20,TSU,22,Yuki,Tsunoda,Red Bull,8,1:28.226,1:27.990,1:28.204
+2025,5,Saudi Arabian Grand Prix,2025-04-20,GAS,10,Pierre,Gasly,Alpine F1 Team,9,1:28.421,1:28.025,1:28.367
+2025,5,Saudi Arabian Grand Prix,2025-04-20,NOR,1,Lando,Norris,McLaren,10,1:27.805,1:27.481,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,ALB,23,Alexander,Albon,Williams,11,1:28.279,1:28.109,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,LAW,30,Liam,Lawson,RB F1 Team,12,1:28.561,1:28.191,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,ALO,14,Fernando,Alonso,Aston Martin,13,1:28.548,1:28.303,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,HAD,6,Isack,Hadjar,RB F1 Team,14,1:28.571,1:28.418,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,BEA,87,Oliver,Bearman,Haas F1 Team,15,1:28.536,1:28.648,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,STR,18,Lance,Stroll,Aston Martin,16,1:28.645,,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,DOO,7,Jack,Doohan,Alpine F1 Team,17,1:28.739,,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,HUL,27,Nico,Hülkenberg,Sauber,18,1:28.782,,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,OCO,31,Esteban,Ocon,Haas F1 Team,19,1:29.092,,
+2025,5,Saudi Arabian Grand Prix,2025-04-20,BOR,5,Gabriel,Bortoleto,Sauber,20,1:29.462,,
+2025,6,Miami Grand Prix,2025-05-04,VER,3,Max,Verstappen,Red Bull,1,,,
+2025,6,Miami Grand Prix,2025-05-04,NOR,1,Lando,Norris,McLaren,2,,,
+2025,6,Miami Grand Prix,2025-05-04,ANT,12,Andrea Kimi,Antonelli,Mercedes,3,,,
+2025,6,Miami Grand Prix,2025-05-04,PIA,81,Oscar,Piastri,McLaren,4,,,
+2025,6,Miami Grand Prix,2025-05-04,RUS,63,George,Russell,Mercedes,5,,,
+2025,6,Miami Grand Prix,2025-05-04,SAI,55,Carlos,Sainz,Williams,6,,,
+2025,6,Miami Grand Prix,2025-05-04,ALB,23,Alexander,Albon,Williams,7,,,
+2025,6,Miami Grand Prix,2025-05-04,LEC,16,Charles,Leclerc,Ferrari,8,,,
+2025,6,Miami Grand Prix,2025-05-04,OCO,31,Esteban,Ocon,Haas F1 Team,9,,,
+2025,6,Miami Grand Prix,2025-05-04,TSU,22,Yuki,Tsunoda,Red Bull,10,,,
+2025,6,Miami Grand Prix,2025-05-04,HAD,6,Isack,Hadjar,RB F1 Team,11,,,
+2025,6,Miami Grand Prix,2025-05-04,HAM,44,Lewis,Hamilton,Ferrari,12,,,
+2025,6,Miami Grand Prix,2025-05-04,BOR,5,Gabriel,Bortoleto,Sauber,13,,,
+2025,6,Miami Grand Prix,2025-05-04,DOO,7,Jack,Doohan,Alpine F1 Team,14,,,
+2025,6,Miami Grand Prix,2025-05-04,LAW,30,Liam,Lawson,RB F1 Team,15,,,
+2025,6,Miami Grand Prix,2025-05-04,HUL,27,Nico,Hülkenberg,Sauber,16,,,
+2025,6,Miami Grand Prix,2025-05-04,ALO,14,Fernando,Alonso,Aston Martin,17,,,
+2025,6,Miami Grand Prix,2025-05-04,GAS,10,Pierre,Gasly,Alpine F1 Team,18,,,
+2025,6,Miami Grand Prix,2025-05-04,STR,18,Lance,Stroll,Aston Martin,19,,,
+2025,6,Miami Grand Prix,2025-05-04,BEA,87,Oliver,Bearman,Haas F1 Team,20,,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,PIA,81,Oscar,Piastri,McLaren,1,1:15.500,1:15.214,1:14.670
+2025,7,Emilia Romagna Grand Prix,2025-05-18,VER,3,Max,Verstappen,Red Bull,2,1:15.175,1:15.394,1:14.704
+2025,7,Emilia Romagna Grand Prix,2025-05-18,RUS,63,George,Russell,Mercedes,3,1:15.852,1:15.334,1:14.807
+2025,7,Emilia Romagna Grand Prix,2025-05-18,NOR,1,Lando,Norris,McLaren,4,1:15.894,1:15.261,1:14.962
+2025,7,Emilia Romagna Grand Prix,2025-05-18,ALO,14,Fernando,Alonso,Aston Martin,5,1:15.695,1:15.442,1:15.431
+2025,7,Emilia Romagna Grand Prix,2025-05-18,SAI,55,Carlos,Sainz,Williams,6,1:15.987,1:15.198,1:15.432
+2025,7,Emilia Romagna Grand Prix,2025-05-18,ALB,23,Alexander,Albon,Williams,7,1:16.123,1:15.521,1:15.473
+2025,7,Emilia Romagna Grand Prix,2025-05-18,STR,18,Lance,Stroll,Aston Martin,8,1:15.817,1:15.497,1:15.581
+2025,7,Emilia Romagna Grand Prix,2025-05-18,HAD,6,Isack,Hadjar,RB F1 Team,9,1:16.253,1:15.510,1:15.746
+2025,7,Emilia Romagna Grand Prix,2025-05-18,GAS,10,Pierre,Gasly,Alpine F1 Team,10,1:15.937,1:15.505,1:15.787
+2025,7,Emilia Romagna Grand Prix,2025-05-18,LEC,16,Charles,Leclerc,Ferrari,11,1:16.108,1:15.604,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,HAM,44,Lewis,Hamilton,Ferrari,12,1:16.163,1:15.765,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,ANT,12,Andrea Kimi,Antonelli,Mercedes,13,1:15.943,1:15.772,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,BOR,5,Gabriel,Bortoleto,Sauber,14,1:16.340,1:16.260,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,COL,43,Franco,Colapinto,Alpine F1 Team,15,1:16.256,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,BEA,87,Oliver,Bearman,Haas F1 Team,16,1:16.918,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,LAW,30,Liam,Lawson,RB F1 Team,16,1:16.379,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,HUL,27,Nico,Hülkenberg,Sauber,17,1:16.518,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,OCO,31,Esteban,Ocon,Haas F1 Team,18,1:16.613,,
+2025,7,Emilia Romagna Grand Prix,2025-05-18,TSU,22,Yuki,Tsunoda,Red Bull,20,,,
+2025,8,Monaco Grand Prix,2025-05-25,NOR,1,Lando,Norris,McLaren,1,1:11.285,1:10.570,1:09.954
+2025,8,Monaco Grand Prix,2025-05-25,LEC,16,Charles,Leclerc,Ferrari,2,1:11.229,1:10.581,1:10.063
+2025,8,Monaco Grand Prix,2025-05-25,PIA,81,Oscar,Piastri,McLaren,3,1:11.308,1:10.858,1:10.129
+2025,8,Monaco Grand Prix,2025-05-25,HAM,44,Lewis,Hamilton,Ferrari,4,1:11.575,1:10.883,1:10.382
+2025,8,Monaco Grand Prix,2025-05-25,VER,3,Max,Verstappen,Red Bull,5,1:11.431,1:10.875,1:10.669
+2025,8,Monaco Grand Prix,2025-05-25,HAD,6,Isack,Hadjar,RB F1 Team,6,1:11.811,1:11.040,1:10.923
+2025,8,Monaco Grand Prix,2025-05-25,ALO,14,Fernando,Alonso,Aston Martin,7,1:11.674,1:11.182,1:10.924
+2025,8,Monaco Grand Prix,2025-05-25,OCO,31,Esteban,Ocon,Haas F1 Team,8,1:11.839,1:11.262,1:10.942
+2025,8,Monaco Grand Prix,2025-05-25,LAW,30,Liam,Lawson,RB F1 Team,9,1:11.818,1:11.250,1:11.129
+2025,8,Monaco Grand Prix,2025-05-25,ALB,23,Alexander,Albon,Williams,10,1:11.629,1:10.732,1:11.213
+2025,8,Monaco Grand Prix,2025-05-25,SAI,55,Carlos,Sainz,Williams,11,1:11.707,1:11.362,
+2025,8,Monaco Grand Prix,2025-05-25,TSU,22,Yuki,Tsunoda,Red Bull,12,1:11.800,1:11.415,
+2025,8,Monaco Grand Prix,2025-05-25,HUL,27,Nico,Hülkenberg,Sauber,13,1:11.871,1:11.596,
+2025,8,Monaco Grand Prix,2025-05-25,RUS,63,George,Russell,Mercedes,14,1:11.507,,
+2025,8,Monaco Grand Prix,2025-05-25,ANT,12,Andrea Kimi,Antonelli,Mercedes,15,1:11.880,,
+2025,8,Monaco Grand Prix,2025-05-25,BOR,5,Gabriel,Bortoleto,Sauber,16,1:11.902,,
+2025,8,Monaco Grand Prix,2025-05-25,BEA,87,Oliver,Bearman,Haas F1 Team,17,1:11.979,,
+2025,8,Monaco Grand Prix,2025-05-25,GAS,10,Pierre,Gasly,Alpine F1 Team,18,1:11.994,,
+2025,8,Monaco Grand Prix,2025-05-25,STR,18,Lance,Stroll,Aston Martin,19,1:12.563,,
+2025,8,Monaco Grand Prix,2025-05-25,COL,43,Franco,Colapinto,Alpine F1 Team,20,1:12.597,,
+2025,9,Spanish Grand Prix,2025-06-01,PIA,81,Oscar,Piastri,McLaren,1,1:12.551,1:11.998,1:11.546
+2025,9,Spanish Grand Prix,2025-06-01,NOR,1,Lando,Norris,McLaren,2,1:12.799,1:12.056,1:11.755
+2025,9,Spanish Grand Prix,2025-06-01,VER,3,Max,Verstappen,Red Bull,3,1:12.798,1:12.358,1:11.848
+2025,9,Spanish Grand Prix,2025-06-01,RUS,63,George,Russell,Mercedes,4,1:12.806,1:12.407,1:11.848
+2025,9,Spanish Grand Prix,2025-06-01,HAM,44,Lewis,Hamilton,Ferrari,5,1:13.058,1:12.447,1:12.045
+2025,9,Spanish Grand Prix,2025-06-01,ANT,12,Andrea Kimi,Antonelli,Mercedes,6,1:12.815,1:12.585,1:12.111
+2025,9,Spanish Grand Prix,2025-06-01,LEC,16,Charles,Leclerc,Ferrari,7,1:13.014,1:12.495,1:12.131
+2025,9,Spanish Grand Prix,2025-06-01,GAS,10,Pierre,Gasly,Alpine F1 Team,8,1:13.081,1:12.611,1:12.199
+2025,9,Spanish Grand Prix,2025-06-01,HAD,6,Isack,Hadjar,RB F1 Team,9,1:13.139,1:12.461,1:12.252
+2025,9,Spanish Grand Prix,2025-06-01,ALO,14,Fernando,Alonso,Aston Martin,10,1:13.102,1:12.523,1:12.284
+2025,9,Spanish Grand Prix,2025-06-01,ALB,23,Alexander,Albon,Williams,11,1:13.044,1:12.641,
+2025,9,Spanish Grand Prix,2025-06-01,BOR,5,Gabriel,Bortoleto,Sauber,12,1:13.045,1:12.756,
+2025,9,Spanish Grand Prix,2025-06-01,LAW,30,Liam,Lawson,RB F1 Team,13,1:13.039,1:12.763,
+2025,9,Spanish Grand Prix,2025-06-01,STR,18,Lance,Stroll,Aston Martin,14,1:13.038,1:13.058,
+2025,9,Spanish Grand Prix,2025-06-01,BEA,87,Oliver,Bearman,Haas F1 Team,15,1:13.074,1:13.315,
+2025,9,Spanish Grand Prix,2025-06-01,HUL,27,Nico,Hülkenberg,Sauber,16,1:13.190,,
+2025,9,Spanish Grand Prix,2025-06-01,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:13.201,,
+2025,9,Spanish Grand Prix,2025-06-01,SAI,55,Carlos,Sainz,Williams,18,1:13.203,,
+2025,9,Spanish Grand Prix,2025-06-01,COL,43,Franco,Colapinto,Alpine F1 Team,19,1:13.334,,
+2025,9,Spanish Grand Prix,2025-06-01,TSU,22,Yuki,Tsunoda,Red Bull,20,1:13.385,,
+2025,10,Canadian Grand Prix,2025-06-15,RUS,63,George,Russell,Mercedes,1,1:12.075,1:11.570,1:10.899
+2025,10,Canadian Grand Prix,2025-06-15,VER,3,Max,Verstappen,Red Bull,2,1:12.054,1:11.638,1:11.059
+2025,10,Canadian Grand Prix,2025-06-15,PIA,81,Oscar,Piastri,McLaren,3,1:11.939,1:11.715,1:11.120
+2025,10,Canadian Grand Prix,2025-06-15,ANT,12,Andrea Kimi,Antonelli,Mercedes,4,1:12.279,1:11.974,1:11.391
+2025,10,Canadian Grand Prix,2025-06-15,HAM,44,Lewis,Hamilton,Ferrari,5,1:11.952,1:11.885,1:11.526
+2025,10,Canadian Grand Prix,2025-06-15,ALO,14,Fernando,Alonso,Aston Martin,6,1:12.073,1:11.805,1:11.586
+2025,10,Canadian Grand Prix,2025-06-15,NOR,1,Lando,Norris,McLaren,7,1:11.826,1:11.599,1:11.625
+2025,10,Canadian Grand Prix,2025-06-15,LEC,16,Charles,Leclerc,Ferrari,8,1:12.038,1:11.626,1:11.682
+2025,10,Canadian Grand Prix,2025-06-15,HAD,6,Isack,Hadjar,RB F1 Team,9,1:12.211,1:12.003,1:11.867
+2025,10,Canadian Grand Prix,2025-06-15,ALB,23,Alexander,Albon,Williams,10,1:12.090,1:11.892,1:11.907
+2025,10,Canadian Grand Prix,2025-06-15,TSU,22,Yuki,Tsunoda,Red Bull,11,1:12.334,1:12.102,
+2025,10,Canadian Grand Prix,2025-06-15,COL,43,Franco,Colapinto,Alpine F1 Team,12,1:12.234,1:12.142,
+2025,10,Canadian Grand Prix,2025-06-15,HUL,27,Nico,Hülkenberg,Sauber,13,1:12.323,1:12.183,
+2025,10,Canadian Grand Prix,2025-06-15,BEA,87,Oliver,Bearman,Haas F1 Team,14,1:12.306,1:12.340,
+2025,10,Canadian Grand Prix,2025-06-15,OCO,31,Esteban,Ocon,Haas F1 Team,15,1:12.378,1:12.634,
+2025,10,Canadian Grand Prix,2025-06-15,BOR,5,Gabriel,Bortoleto,Sauber,16,1:12.385,,
+2025,10,Canadian Grand Prix,2025-06-15,SAI,55,Carlos,Sainz,Williams,17,1:12.398,,
+2025,10,Canadian Grand Prix,2025-06-15,STR,18,Lance,Stroll,Aston Martin,18,1:12.517,,
+2025,10,Canadian Grand Prix,2025-06-15,LAW,30,Liam,Lawson,RB F1 Team,19,1:12.525,,
+2025,10,Canadian Grand Prix,2025-06-15,GAS,10,Pierre,Gasly,Alpine F1 Team,20,1:12.667,,
+2025,11,Austrian Grand Prix,2025-06-29,NOR,1,Lando,Norris,McLaren,1,1:04.672,1:04.410,1:03.971
+2025,11,Austrian Grand Prix,2025-06-29,LEC,16,Charles,Leclerc,Ferrari,2,1:05.197,1:04.734,1:04.492
+2025,11,Austrian Grand Prix,2025-06-29,PIA,81,Oscar,Piastri,McLaren,3,1:04.966,1:04.556,1:04.554
+2025,11,Austrian Grand Prix,2025-06-29,HAM,44,Lewis,Hamilton,Ferrari,4,1:05.115,1:04.896,1:04.582
+2025,11,Austrian Grand Prix,2025-06-29,RUS,63,George,Russell,Mercedes,5,1:05.189,1:04.860,1:04.763
+2025,11,Austrian Grand Prix,2025-06-29,LAW,30,Liam,Lawson,RB F1 Team,6,1:05.017,1:05.041,1:04.926
+2025,11,Austrian Grand Prix,2025-06-29,VER,3,Max,Verstappen,Red Bull,7,1:05.106,1:04.836,1:04.929
+2025,11,Austrian Grand Prix,2025-06-29,BOR,5,Gabriel,Bortoleto,Sauber,8,1:05.123,1:04.846,1:05.132
+2025,11,Austrian Grand Prix,2025-06-29,ANT,12,Andrea Kimi,Antonelli,Mercedes,9,1:05.178,1:05.052,1:05.276
+2025,11,Austrian Grand Prix,2025-06-29,GAS,10,Pierre,Gasly,Alpine F1 Team,10,1:05.054,1:04.846,1:05.649
+2025,11,Austrian Grand Prix,2025-06-29,ALO,14,Fernando,Alonso,Aston Martin,11,1:05.197,1:05.128,
+2025,11,Austrian Grand Prix,2025-06-29,ALB,23,Alexander,Albon,Williams,12,1:05.143,1:05.205,
+2025,11,Austrian Grand Prix,2025-06-29,HAD,6,Isack,Hadjar,RB F1 Team,13,1:05.063,1:05.226,
+2025,11,Austrian Grand Prix,2025-06-29,COL,43,Franco,Colapinto,Alpine F1 Team,14,1:05.278,1:05.288,
+2025,11,Austrian Grand Prix,2025-06-29,BEA,87,Oliver,Bearman,Haas F1 Team,15,1:05.218,1:05.312,
+2025,11,Austrian Grand Prix,2025-06-29,STR,18,Lance,Stroll,Aston Martin,16,1:05.329,,
+2025,11,Austrian Grand Prix,2025-06-29,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:05.364,,
+2025,11,Austrian Grand Prix,2025-06-29,TSU,22,Yuki,Tsunoda,Red Bull,18,1:05.369,,
+2025,11,Austrian Grand Prix,2025-06-29,SAI,55,Carlos,Sainz,Williams,19,1:05.582,,
+2025,11,Austrian Grand Prix,2025-06-29,HUL,27,Nico,Hülkenberg,Sauber,20,1:05.606,,
+2025,12,British Grand Prix,2025-07-06,VER,3,Max,Verstappen,Red Bull,1,1:25.886,1:25.316,1:24.892
+2025,12,British Grand Prix,2025-07-06,PIA,81,Oscar,Piastri,McLaren,2,1:25.963,1:25.316,1:24.995
+2025,12,British Grand Prix,2025-07-06,NOR,1,Lando,Norris,McLaren,3,1:26.123,1:25.231,1:25.010
+2025,12,British Grand Prix,2025-07-06,RUS,63,George,Russell,Mercedes,4,1:26.236,1:25.637,1:25.029
+2025,12,British Grand Prix,2025-07-06,HAM,44,Lewis,Hamilton,Ferrari,5,1:26.296,1:25.084,1:25.095
+2025,12,British Grand Prix,2025-07-06,LEC,16,Charles,Leclerc,Ferrari,6,1:26.186,1:25.133,1:25.121
+2025,12,British Grand Prix,2025-07-06,ANT,12,Andrea Kimi,Antonelli,Mercedes,7,1:26.265,1:25.620,1:25.374
+2025,12,British Grand Prix,2025-07-06,BEA,87,Oliver,Bearman,Haas F1 Team,8,1:26.005,1:25.534,1:25.471
+2025,12,British Grand Prix,2025-07-06,ALO,14,Fernando,Alonso,Aston Martin,9,1:26.108,1:25.593,1:25.621
+2025,12,British Grand Prix,2025-07-06,GAS,10,Pierre,Gasly,Alpine F1 Team,10,1:26.328,1:25.711,1:25.785
+2025,12,British Grand Prix,2025-07-06,SAI,55,Carlos,Sainz,Williams,11,1:26.175,1:25.746,
+2025,12,British Grand Prix,2025-07-06,TSU,22,Yuki,Tsunoda,Red Bull,12,1:26.275,1:25.826,
+2025,12,British Grand Prix,2025-07-06,HAD,6,Isack,Hadjar,RB F1 Team,13,1:26.177,1:25.864,
+2025,12,British Grand Prix,2025-07-06,ALB,23,Alexander,Albon,Williams,14,1:26.093,1:25.889,
+2025,12,British Grand Prix,2025-07-06,OCO,31,Esteban,Ocon,Haas F1 Team,15,1:26.136,1:25.950,
+2025,12,British Grand Prix,2025-07-06,LAW,30,Liam,Lawson,RB F1 Team,16,1:26.440,,
+2025,12,British Grand Prix,2025-07-06,BOR,5,Gabriel,Bortoleto,Sauber,17,1:26.446,,
+2025,12,British Grand Prix,2025-07-06,STR,18,Lance,Stroll,Aston Martin,18,1:26.504,,
+2025,12,British Grand Prix,2025-07-06,HUL,27,Nico,Hülkenberg,Sauber,19,1:26.574,,
+2025,12,British Grand Prix,2025-07-06,COL,43,Franco,Colapinto,Alpine F1 Team,20,1:27.060,,
+2025,13,Belgian Grand Prix,2025-07-27,NOR,1,Lando,Norris,McLaren,1,1:41.010,1:40.715,1:40.562
+2025,13,Belgian Grand Prix,2025-07-27,PIA,81,Oscar,Piastri,McLaren,2,1:41.201,1:40.626,1:40.647
+2025,13,Belgian Grand Prix,2025-07-27,LEC,16,Charles,Leclerc,Ferrari,3,1:41.635,1:41.084,1:40.900
+2025,13,Belgian Grand Prix,2025-07-27,VER,3,Max,Verstappen,Red Bull,4,1:41.334,1:40.951,1:40.903
+2025,13,Belgian Grand Prix,2025-07-27,ALB,23,Alexander,Albon,Williams,5,1:41.772,1:41.505,1:41.201
+2025,13,Belgian Grand Prix,2025-07-27,RUS,63,George,Russell,Mercedes,6,1:41.784,1:41.254,1:41.260
+2025,13,Belgian Grand Prix,2025-07-27,TSU,22,Yuki,Tsunoda,Red Bull,7,1:41.840,1:41.245,1:41.284
+2025,13,Belgian Grand Prix,2025-07-27,HAD,6,Isack,Hadjar,RB F1 Team,8,1:41.572,1:41.281,1:41.310
+2025,13,Belgian Grand Prix,2025-07-27,LAW,30,Liam,Lawson,RB F1 Team,9,1:41.748,1:41.297,1:41.328
+2025,13,Belgian Grand Prix,2025-07-27,BOR,5,Gabriel,Bortoleto,Sauber,10,1:41.908,1:41.336,1:42.387
+2025,13,Belgian Grand Prix,2025-07-27,OCO,31,Esteban,Ocon,Haas F1 Team,11,1:41.884,1:41.525,
+2025,13,Belgian Grand Prix,2025-07-27,BEA,87,Oliver,Bearman,Haas F1 Team,12,1:41.617,1:41.617,
+2025,13,Belgian Grand Prix,2025-07-27,GAS,10,Pierre,Gasly,Alpine F1 Team,13,1:41.800,1:41.633,
+2025,13,Belgian Grand Prix,2025-07-27,HUL,27,Nico,Hülkenberg,Sauber,14,1:41.844,1:41.707,
+2025,13,Belgian Grand Prix,2025-07-27,SAI,55,Carlos,Sainz,Williams,15,1:41.691,1:41.758,
+2025,13,Belgian Grand Prix,2025-07-27,HAM,44,Lewis,Hamilton,Ferrari,16,1:41.939,,
+2025,13,Belgian Grand Prix,2025-07-27,COL,43,Franco,Colapinto,Alpine F1 Team,17,1:42.022,,
+2025,13,Belgian Grand Prix,2025-07-27,ANT,12,Andrea Kimi,Antonelli,Mercedes,18,1:42.139,,
+2025,13,Belgian Grand Prix,2025-07-27,ALO,14,Fernando,Alonso,Aston Martin,19,1:42.385,,
+2025,13,Belgian Grand Prix,2025-07-27,STR,18,Lance,Stroll,Aston Martin,20,1:42.502,,
+2025,14,Hungarian Grand Prix,2025-08-03,LEC,16,Charles,Leclerc,Ferrari,1,1:15.582,1:15.455,1:15.372
+2025,14,Hungarian Grand Prix,2025-08-03,PIA,81,Oscar,Piastri,McLaren,2,1:15.211,1:14.941,1:15.398
+2025,14,Hungarian Grand Prix,2025-08-03,NOR,1,Lando,Norris,McLaren,3,1:15.523,1:14.890,1:15.413
+2025,14,Hungarian Grand Prix,2025-08-03,RUS,63,George,Russell,Mercedes,4,1:15.627,1:15.201,1:15.425
+2025,14,Hungarian Grand Prix,2025-08-03,ALO,14,Fernando,Alonso,Aston Martin,5,1:15.281,1:15.395,1:15.481
+2025,14,Hungarian Grand Prix,2025-08-03,STR,18,Lance,Stroll,Aston Martin,6,1:15.673,1:15.129,1:15.498
+2025,14,Hungarian Grand Prix,2025-08-03,BOR,5,Gabriel,Bortoleto,Sauber,7,1:15.586,1:15.687,1:15.725
+2025,14,Hungarian Grand Prix,2025-08-03,VER,3,Max,Verstappen,Red Bull,8,1:15.736,1:15.547,1:15.728
+2025,14,Hungarian Grand Prix,2025-08-03,LAW,30,Liam,Lawson,RB F1 Team,9,1:15.849,1:15.630,1:15.821
+2025,14,Hungarian Grand Prix,2025-08-03,HAD,6,Isack,Hadjar,RB F1 Team,10,1:15.516,1:15.469,1:15.915
+2025,14,Hungarian Grand Prix,2025-08-03,BEA,87,Oliver,Bearman,Haas F1 Team,11,1:15.750,1:15.694,
+2025,14,Hungarian Grand Prix,2025-08-03,HAM,44,Lewis,Hamilton,Ferrari,12,1:15.733,1:15.702,
+2025,14,Hungarian Grand Prix,2025-08-03,SAI,55,Carlos,Sainz,Williams,13,1:15.652,1:15.781,
+2025,14,Hungarian Grand Prix,2025-08-03,COL,43,Franco,Colapinto,Alpine F1 Team,14,1:15.875,1:16.159,
+2025,14,Hungarian Grand Prix,2025-08-03,ANT,12,Andrea Kimi,Antonelli,Mercedes,15,1:15.782,1:16.386,
+2025,14,Hungarian Grand Prix,2025-08-03,TSU,22,Yuki,Tsunoda,Red Bull,16,1:15.899,,
+2025,14,Hungarian Grand Prix,2025-08-03,GAS,10,Pierre,Gasly,Alpine F1 Team,17,1:15.966,,
+2025,14,Hungarian Grand Prix,2025-08-03,OCO,31,Esteban,Ocon,Haas F1 Team,18,1:16.023,,
+2025,14,Hungarian Grand Prix,2025-08-03,HUL,27,Nico,Hülkenberg,Sauber,19,1:16.081,,
+2025,14,Hungarian Grand Prix,2025-08-03,ALB,23,Alexander,Albon,Williams,20,1:16.223,,
+2025,15,Dutch Grand Prix,2025-08-31,PIA,81,Oscar,Piastri,McLaren,1,1:09.338,1:08.964,1:08.662
+2025,15,Dutch Grand Prix,2025-08-31,NOR,1,Lando,Norris,McLaren,2,1:09.469,1:08.874,1:08.674
+2025,15,Dutch Grand Prix,2025-08-31,VER,3,Max,Verstappen,Red Bull,3,1:09.696,1:09.122,1:08.925
+2025,15,Dutch Grand Prix,2025-08-31,HAD,6,Isack,Hadjar,RB F1 Team,4,1:09.966,1:09.439,1:09.208
+2025,15,Dutch Grand Prix,2025-08-31,RUS,63,George,Russell,Mercedes,5,1:09.676,1:09.313,1:09.255
+2025,15,Dutch Grand Prix,2025-08-31,LEC,16,Charles,Leclerc,Ferrari,6,1:09.906,1:09.304,1:09.340
+2025,15,Dutch Grand Prix,2025-08-31,HAM,44,Lewis,Hamilton,Ferrari,7,1:09.900,1:09.261,1:09.390
+2025,15,Dutch Grand Prix,2025-08-31,LAW,30,Liam,Lawson,RB F1 Team,8,1:09.779,1:09.383,1:09.500
+2025,15,Dutch Grand Prix,2025-08-31,SAI,55,Carlos,Sainz,Williams,9,1:09.980,1:09.472,1:09.505
+2025,15,Dutch Grand Prix,2025-08-31,ALO,14,Fernando,Alonso,Aston Martin,10,1:09.950,1:09.366,1:09.630
+2025,15,Dutch Grand Prix,2025-08-31,ANT,12,Andrea Kimi,Antonelli,Mercedes,11,1:09.845,1:09.493,
+2025,15,Dutch Grand Prix,2025-08-31,TSU,22,Yuki,Tsunoda,Red Bull,12,1:09.954,1:09.622,
+2025,15,Dutch Grand Prix,2025-08-31,BOR,5,Gabriel,Bortoleto,Sauber,13,1:10.037,1:09.622,
+2025,15,Dutch Grand Prix,2025-08-31,GAS,10,Pierre,Gasly,Alpine F1 Team,14,1:09.894,1:09.637,
+2025,15,Dutch Grand Prix,2025-08-31,ALB,23,Alexander,Albon,Williams,15,1:09.792,1:09.652,
+2025,15,Dutch Grand Prix,2025-08-31,COL,43,Franco,Colapinto,Alpine F1 Team,16,1:10.104,,
+2025,15,Dutch Grand Prix,2025-08-31,HUL,27,Nico,Hülkenberg,Sauber,17,1:10.195,,
+2025,15,Dutch Grand Prix,2025-08-31,OCO,31,Esteban,Ocon,Haas F1 Team,18,1:10.197,,
+2025,15,Dutch Grand Prix,2025-08-31,BEA,87,Oliver,Bearman,Haas F1 Team,19,1:10.262,,
+2025,15,Dutch Grand Prix,2025-08-31,STR,18,Lance,Stroll,Aston Martin,20,,,
+2025,16,Italian Grand Prix,2025-09-07,VER,3,Max,Verstappen,Red Bull,1,1:19.455,1:19.140,1:18.792
+2025,16,Italian Grand Prix,2025-09-07,NOR,1,Lando,Norris,McLaren,2,1:19.517,1:19.293,1:18.869
+2025,16,Italian Grand Prix,2025-09-07,PIA,81,Oscar,Piastri,McLaren,3,1:19.711,1:19.286,1:18.982
+2025,16,Italian Grand Prix,2025-09-07,LEC,16,Charles,Leclerc,Ferrari,4,1:19.689,1:19.310,1:19.007
+2025,16,Italian Grand Prix,2025-09-07,HAM,44,Lewis,Hamilton,Ferrari,5,1:19.765,1:19.371,1:19.124
+2025,16,Italian Grand Prix,2025-09-07,RUS,63,George,Russell,Mercedes,6,1:19.414,1:19.287,1:19.157
+2025,16,Italian Grand Prix,2025-09-07,ANT,12,Andrea Kimi,Antonelli,Mercedes,7,1:19.747,1:19.245,1:19.200
+2025,16,Italian Grand Prix,2025-09-07,BOR,5,Gabriel,Bortoleto,Sauber,8,1:19.688,1:19.323,1:19.390
+2025,16,Italian Grand Prix,2025-09-07,ALO,14,Fernando,Alonso,Aston Martin,9,1:19.658,1:19.362,1:19.424
+2025,16,Italian Grand Prix,2025-09-07,TSU,22,Yuki,Tsunoda,Red Bull,10,1:19.619,1:19.433,1:19.519
+2025,16,Italian Grand Prix,2025-09-07,BEA,87,Oliver,Bearman,Haas F1 Team,11,1:19.688,1:19.446,
+2025,16,Italian Grand Prix,2025-09-07,HUL,27,Nico,Hülkenberg,Sauber,12,1:19.777,1:19.498,
+2025,16,Italian Grand Prix,2025-09-07,SAI,55,Carlos,Sainz,Williams,13,1:19.644,1:19.528,
+2025,16,Italian Grand Prix,2025-09-07,ALB,23,Alexander,Albon,Williams,14,1:19.837,1:19.583,
+2025,16,Italian Grand Prix,2025-09-07,OCO,31,Esteban,Ocon,Haas F1 Team,15,1:19.816,1:19.707,
+2025,16,Italian Grand Prix,2025-09-07,HAD,6,Isack,Hadjar,RB F1 Team,16,1:19.917,,
+2025,16,Italian Grand Prix,2025-09-07,STR,18,Lance,Stroll,Aston Martin,17,1:19.948,,
+2025,16,Italian Grand Prix,2025-09-07,COL,43,Franco,Colapinto,Alpine F1 Team,18,1:19.992,,
+2025,16,Italian Grand Prix,2025-09-07,GAS,10,Pierre,Gasly,Alpine F1 Team,19,1:20.103,,
+2025,16,Italian Grand Prix,2025-09-07,LAW,30,Liam,Lawson,RB F1 Team,20,1:20.279,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,VER,3,Max,Verstappen,Red Bull,1,1:41.331,1:41.255,1:41.117
+2025,17,Azerbaijan Grand Prix,2025-09-21,SAI,55,Carlos,Sainz,Williams,2,1:42.635,1:41.675,1:41.595
+2025,17,Azerbaijan Grand Prix,2025-09-21,LAW,30,Liam,Lawson,RB F1 Team,3,1:42.257,1:41.537,1:41.707
+2025,17,Azerbaijan Grand Prix,2025-09-21,ANT,12,Andrea Kimi,Antonelli,Mercedes,4,1:42.247,1:41.464,1:41.717
+2025,17,Azerbaijan Grand Prix,2025-09-21,RUS,63,George,Russell,Mercedes,5,1:41.646,1:41.455,1:42.070
+2025,17,Azerbaijan Grand Prix,2025-09-21,TSU,22,Yuki,Tsunoda,Red Bull,6,1:42.347,1:41.788,1:42.143
+2025,17,Azerbaijan Grand Prix,2025-09-21,NOR,1,Lando,Norris,McLaren,7,1:41.322,1:41.396,1:42.239
+2025,17,Azerbaijan Grand Prix,2025-09-21,HAD,6,Isack,Hadjar,RB F1 Team,8,1:41.656,1:41.647,1:42.372
+2025,17,Azerbaijan Grand Prix,2025-09-21,PIA,81,Oscar,Piastri,McLaren,9,1:41.839,1:41.414,
+2025,17,Azerbaijan Grand Prix,2025-09-21,LEC,16,Charles,Leclerc,Ferrari,10,1:41.458,1:41.519,
+2025,17,Azerbaijan Grand Prix,2025-09-21,ALO,14,Fernando,Alonso,Aston Martin,11,1:42.211,1:41.857,
+2025,17,Azerbaijan Grand Prix,2025-09-21,HAM,44,Lewis,Hamilton,Ferrari,12,1:41.821,1:42.183,
+2025,17,Azerbaijan Grand Prix,2025-09-21,BOR,5,Gabriel,Bortoleto,Sauber,13,1:42.511,1:42.277,
+2025,17,Azerbaijan Grand Prix,2025-09-21,STR,18,Lance,Stroll,Aston Martin,14,1:42.101,1:43.061,
+2025,17,Azerbaijan Grand Prix,2025-09-21,BEA,87,Oliver,Bearman,Haas F1 Team,15,1:42.666,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,COL,43,Franco,Colapinto,Alpine F1 Team,16,1:42.779,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,HUL,27,Nico,Hülkenberg,Sauber,17,1:42.916,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,GAS,10,Pierre,Gasly,Alpine F1 Team,18,1:43.139,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,ALB,23,Alexander,Albon,Williams,19,1:43.778,,
+2025,17,Azerbaijan Grand Prix,2025-09-21,OCO,31,Esteban,Ocon,Haas F1 Team,20,,,
+2025,18,Singapore Grand Prix,2025-10-05,RUS,63,George,Russell,Mercedes,1,1:29.928,1:29.562,1:29.158
+2025,18,Singapore Grand Prix,2025-10-05,VER,3,Max,Verstappen,Red Bull,2,1:30.028,1:29.572,1:29.340
+2025,18,Singapore Grand Prix,2025-10-05,PIA,81,Oscar,Piastri,McLaren,3,1:30.313,1:29.813,1:29.524
+2025,18,Singapore Grand Prix,2025-10-05,ANT,12,Andrea Kimi,Antonelli,Mercedes,4,1:30.036,1:29.649,1:29.537
+2025,18,Singapore Grand Prix,2025-10-05,NOR,1,Lando,Norris,McLaren,5,1:29.932,1:29.809,1:29.586
+2025,18,Singapore Grand Prix,2025-10-05,HAM,44,Lewis,Hamilton,Ferrari,6,1:29.765,1:29.936,1:29.688
+2025,18,Singapore Grand Prix,2025-10-05,LEC,16,Charles,Leclerc,Ferrari,7,1:30.370,1:29.914,1:29.784
+2025,18,Singapore Grand Prix,2025-10-05,HAD,6,Isack,Hadjar,RB F1 Team,8,1:30.214,1:30.016,1:29.846
+2025,18,Singapore Grand Prix,2025-10-05,BEA,87,Oliver,Bearman,Haas F1 Team,9,1:30.420,1:30.076,1:29.868
+2025,18,Singapore Grand Prix,2025-10-05,ALO,14,Fernando,Alonso,Aston Martin,10,1:30.745,1:30.054,1:29.955
+2025,18,Singapore Grand Prix,2025-10-05,HUL,27,Nico,Hülkenberg,Sauber,11,1:30.715,1:30.141,
+2025,18,Singapore Grand Prix,2025-10-05,LAW,30,Liam,Lawson,RB F1 Team,12,1:30.681,1:30.320,
+2025,18,Singapore Grand Prix,2025-10-05,TSU,22,Yuki,Tsunoda,Red Bull,13,1:30.574,1:30.353,
+2025,18,Singapore Grand Prix,2025-10-05,BOR,5,Gabriel,Bortoleto,Sauber,14,1:30.820,,
+2025,18,Singapore Grand Prix,2025-10-05,STR,18,Lance,Stroll,Aston Martin,15,1:30.949,,
+2025,18,Singapore Grand Prix,2025-10-05,COL,43,Franco,Colapinto,Alpine F1 Team,16,1:30.982,,
+2025,18,Singapore Grand Prix,2025-10-05,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:30.989,,
+2025,18,Singapore Grand Prix,2025-10-05,GAS,10,Pierre,Gasly,Alpine F1 Team,18,1:31.261,,
+2025,18,Singapore Grand Prix,2025-10-05,ALB,23,Alexander,Albon,Williams,19,,,
+2025,18,Singapore Grand Prix,2025-10-05,SAI,55,Carlos,Sainz,Williams,20,,,
+2025,19,United States Grand Prix,2025-10-19,VER,3,Max,Verstappen,Red Bull,1,1:33.207,1:32.701,1:32.510
+2025,19,United States Grand Prix,2025-10-19,NOR,1,Lando,Norris,McLaren,2,1:33.843,1:32.876,1:32.801
+2025,19,United States Grand Prix,2025-10-19,LEC,16,Charles,Leclerc,Ferrari,3,1:33.525,1:32.869,1:32.807
+2025,19,United States Grand Prix,2025-10-19,RUS,63,George,Russell,Mercedes,4,1:33.311,1:33.058,1:32.826
+2025,19,United States Grand Prix,2025-10-19,HAM,44,Lewis,Hamilton,Ferrari,5,1:33.685,1:32.914,1:32.912
+2025,19,United States Grand Prix,2025-10-19,PIA,81,Oscar,Piastri,McLaren,6,1:33.746,1:33.228,1:33.084
+2025,19,United States Grand Prix,2025-10-19,ANT,12,Andrea Kimi,Antonelli,Mercedes,7,1:33.501,1:33.044,1:33.114
+2025,19,United States Grand Prix,2025-10-19,BEA,87,Oliver,Bearman,Haas F1 Team,8,1:33.921,1:33.238,1:33.139
+2025,19,United States Grand Prix,2025-10-19,SAI,55,Carlos,Sainz,Williams,9,1:33.739,1:33.124,1:33.150
+2025,19,United States Grand Prix,2025-10-19,ALO,14,Fernando,Alonso,Aston Martin,10,1:33.741,1:33.237,1:33.160
+2025,19,United States Grand Prix,2025-10-19,HUL,27,Nico,Hülkenberg,Sauber,11,1:33.551,1:33.334,
+2025,19,United States Grand Prix,2025-10-19,LAW,30,Liam,Lawson,RB F1 Team,12,1:33.549,1:33.360,
+2025,19,United States Grand Prix,2025-10-19,TSU,22,Yuki,Tsunoda,Red Bull,13,1:33.935,1:33.466,
+2025,19,United States Grand Prix,2025-10-19,GAS,10,Pierre,Gasly,Alpine F1 Team,14,1:33.599,1:33.651,
+2025,19,United States Grand Prix,2025-10-19,COL,43,Franco,Colapinto,Alpine F1 Team,15,1:34.039,1:34.044,
+2025,19,United States Grand Prix,2025-10-19,BOR,5,Gabriel,Bortoleto,Sauber,16,1:34.125,,
+2025,19,United States Grand Prix,2025-10-19,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:34.136,,
+2025,19,United States Grand Prix,2025-10-19,STR,18,Lance,Stroll,Aston Martin,18,1:34.540,,
+2025,19,United States Grand Prix,2025-10-19,ALB,23,Alexander,Albon,Williams,19,1:34.690,,
+2025,19,United States Grand Prix,2025-10-19,HAD,6,Isack,Hadjar,RB F1 Team,20,,,
+2025,20,Mexico City Grand Prix,2025-10-26,NOR,1,Lando,Norris,McLaren,1,1:16.899,1:16.252,1:15.586
+2025,20,Mexico City Grand Prix,2025-10-26,LEC,16,Charles,Leclerc,Ferrari,2,1:17.024,1:16.658,1:15.848
+2025,20,Mexico City Grand Prix,2025-10-26,HAM,44,Lewis,Hamilton,Ferrari,3,1:16.736,1:16.458,1:15.938
+2025,20,Mexico City Grand Prix,2025-10-26,RUS,63,George,Russell,Mercedes,4,1:16.895,1:16.537,1:16.034
+2025,20,Mexico City Grand Prix,2025-10-26,VER,3,Max,Verstappen,Red Bull,5,1:17.076,1:16.605,1:16.070
+2025,20,Mexico City Grand Prix,2025-10-26,ANT,12,Andrea Kimi,Antonelli,Mercedes,6,1:17.291,1:16.773,1:16.118
+2025,20,Mexico City Grand Prix,2025-10-26,SAI,55,Carlos,Sainz,Williams,7,1:17.171,1:16.607,1:16.172
+2025,20,Mexico City Grand Prix,2025-10-26,PIA,81,Oscar,Piastri,McLaren,8,1:17.158,1:16.737,1:16.174
+2025,20,Mexico City Grand Prix,2025-10-26,HAD,6,Isack,Hadjar,RB F1 Team,9,1:16.733,1:16.804,1:16.252
+2025,20,Mexico City Grand Prix,2025-10-26,BEA,87,Oliver,Bearman,Haas F1 Team,10,1:17.040,1:16.787,1:16.460
+2025,20,Mexico City Grand Prix,2025-10-26,TSU,22,Yuki,Tsunoda,Red Bull,11,1:17.234,1:16.816,
+2025,20,Mexico City Grand Prix,2025-10-26,OCO,31,Esteban,Ocon,Haas F1 Team,12,1:16.948,1:16.837,
+2025,20,Mexico City Grand Prix,2025-10-26,HUL,27,Nico,Hülkenberg,Sauber,13,1:17.251,1:17.016,
+2025,20,Mexico City Grand Prix,2025-10-26,ALO,14,Fernando,Alonso,Aston Martin,14,1:17.232,1:17.103,
+2025,20,Mexico City Grand Prix,2025-10-26,LAW,30,Liam,Lawson,RB F1 Team,15,1:16.961,1:18.072,
+2025,20,Mexico City Grand Prix,2025-10-26,BOR,5,Gabriel,Bortoleto,Sauber,16,1:17.412,,
+2025,20,Mexico City Grand Prix,2025-10-26,ALB,23,Alexander,Albon,Williams,17,1:17.490,,
+2025,20,Mexico City Grand Prix,2025-10-26,GAS,10,Pierre,Gasly,Alpine F1 Team,18,1:17.546,,
+2025,20,Mexico City Grand Prix,2025-10-26,STR,18,Lance,Stroll,Aston Martin,19,1:17.606,,
+2025,20,Mexico City Grand Prix,2025-10-26,COL,43,Franco,Colapinto,Alpine F1 Team,20,1:17.670,,
+2025,21,São Paulo Grand Prix,2025-11-09,NOR,1,Lando,Norris,McLaren,1,1:09.656,1:09.616,1:09.511
+2025,21,São Paulo Grand Prix,2025-11-09,ANT,12,Andrea Kimi,Antonelli,Mercedes,2,1:10.192,1:09.774,1:09.685
+2025,21,São Paulo Grand Prix,2025-11-09,LEC,16,Charles,Leclerc,Ferrari,3,1:09.934,1:09.801,1:09.805
+2025,21,São Paulo Grand Prix,2025-11-09,PIA,81,Oscar,Piastri,McLaren,4,1:09.928,1:09.835,1:09.886
+2025,21,São Paulo Grand Prix,2025-11-09,HAD,6,Isack,Hadjar,RB F1 Team,5,1:10.083,1:09.970,1:09.931
+2025,21,São Paulo Grand Prix,2025-11-09,RUS,63,George,Russell,Mercedes,6,1:09.935,1:09.880,1:09.942
+2025,21,São Paulo Grand Prix,2025-11-09,LAW,30,Liam,Lawson,RB F1 Team,7,1:10.108,1:09.950,1:09.962
+2025,21,São Paulo Grand Prix,2025-11-09,BEA,87,Oliver,Bearman,Haas F1 Team,8,1:09.891,1:09.755,1:09.977
+2025,21,São Paulo Grand Prix,2025-11-09,GAS,10,Pierre,Gasly,Alpine F1 Team,9,1:09.885,1:09.857,1:10.002
+2025,21,São Paulo Grand Prix,2025-11-09,HUL,27,Nico,Hülkenberg,Sauber,10,1:10.337,1:09.985,1:10.039
+2025,21,São Paulo Grand Prix,2025-11-09,ALO,14,Fernando,Alonso,Aston Martin,11,1:10.181,1:10.001,
+2025,21,São Paulo Grand Prix,2025-11-09,ALB,23,Alexander,Albon,Williams,12,1:10.115,1:10.053,
+2025,21,São Paulo Grand Prix,2025-11-09,HAM,44,Lewis,Hamilton,Ferrari,13,1:10.016,1:10.100,
+2025,21,São Paulo Grand Prix,2025-11-09,STR,18,Lance,Stroll,Aston Martin,14,1:10.041,1:10.161,
+2025,21,São Paulo Grand Prix,2025-11-09,SAI,55,Carlos,Sainz,Williams,15,1:10.184,1:10.472,
+2025,21,São Paulo Grand Prix,2025-11-09,VER,3,Max,Verstappen,Red Bull,16,1:10.403,,
+2025,21,São Paulo Grand Prix,2025-11-09,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:10.438,,
+2025,21,São Paulo Grand Prix,2025-11-09,COL,43,Franco,Colapinto,Alpine F1 Team,18,1:10.632,,
+2025,21,São Paulo Grand Prix,2025-11-09,TSU,22,Yuki,Tsunoda,Red Bull,19,1:10.711,,
+2025,22,Las Vegas Grand Prix,2025-11-23,NOR,1,Lando,Norris,McLaren,1,1:55.473,1:51.379,1:47.934
+2025,22,Las Vegas Grand Prix,2025-11-23,VER,3,Max,Verstappen,Red Bull,2,1:53.458,1:51.593,1:48.257
+2025,22,Las Vegas Grand Prix,2025-11-23,SAI,55,Carlos,Sainz,Williams,3,1:54.873,1:51.144,1:48.296
+2025,22,Las Vegas Grand Prix,2025-11-23,RUS,63,George,Russell,Mercedes,4,1:53.144,1:50.935,1:48.803
+2025,22,Las Vegas Grand Prix,2025-11-23,PIA,81,Oscar,Piastri,McLaren,5,1:54.544,1:52.126,1:48.961
+2025,22,Las Vegas Grand Prix,2025-11-23,LAW,30,Liam,Lawson,RB F1 Team,6,1:54.828,1:51.621,1:49.062
+2025,22,Las Vegas Grand Prix,2025-11-23,ALO,14,Fernando,Alonso,Aston Martin,7,1:53.739,1:51.865,1:49.466
+2025,22,Las Vegas Grand Prix,2025-11-23,HAD,6,Isack,Hadjar,RB F1 Team,8,1:55.613,1:51.120,1:49.554
+2025,22,Las Vegas Grand Prix,2025-11-23,LEC,16,Charles,Leclerc,Ferrari,9,1:54.814,1:51.952,1:49.872
+2025,22,Las Vegas Grand Prix,2025-11-23,GAS,10,Pierre,Gasly,Alpine F1 Team,10,1:54.432,1:51.760,1:51.540
+2025,22,Las Vegas Grand Prix,2025-11-23,HUL,27,Nico,Hülkenberg,Sauber,11,1:54.555,1:52.781,
+2025,22,Las Vegas Grand Prix,2025-11-23,STR,18,Lance,Stroll,Aston Martin,12,1:54.416,1:52.850,
+2025,22,Las Vegas Grand Prix,2025-11-23,OCO,31,Esteban,Ocon,Haas F1 Team,13,1:54.635,1:52.987,
+2025,22,Las Vegas Grand Prix,2025-11-23,BEA,87,Oliver,Bearman,Haas F1 Team,14,1:56.016,1:53.094,
+2025,22,Las Vegas Grand Prix,2025-11-23,COL,43,Franco,Colapinto,Alpine F1 Team,15,1:54.847,1:53.683,
+2025,22,Las Vegas Grand Prix,2025-11-23,ALB,23,Alexander,Albon,Williams,16,1:56.220,,
+2025,22,Las Vegas Grand Prix,2025-11-23,ANT,12,Andrea Kimi,Antonelli,Mercedes,17,1:56.314,,
+2025,22,Las Vegas Grand Prix,2025-11-23,BOR,5,Gabriel,Bortoleto,Sauber,18,1:56.674,,
+2025,22,Las Vegas Grand Prix,2025-11-23,TSU,22,Yuki,Tsunoda,Red Bull,19,1:56.798,,
+2025,22,Las Vegas Grand Prix,2025-11-23,HAM,44,Lewis,Hamilton,Ferrari,20,1:57.115,,
+2025,23,Qatar Grand Prix,2025-11-30,PIA,81,Oscar,Piastri,McLaren,1,1:20.234,1:19.650,1:19.387
+2025,23,Qatar Grand Prix,2025-11-30,NOR,1,Lando,Norris,McLaren,2,1:20.157,1:19.861,1:19.495
+2025,23,Qatar Grand Prix,2025-11-30,VER,3,Max,Verstappen,Red Bull,3,1:20.472,1:19.985,1:19.651
+2025,23,Qatar Grand Prix,2025-11-30,RUS,63,George,Russell,Mercedes,4,1:20.074,1:20.186,1:19.662
+2025,23,Qatar Grand Prix,2025-11-30,ANT,12,Andrea Kimi,Antonelli,Mercedes,5,1:20.576,1:20.084,1:19.846
+2025,23,Qatar Grand Prix,2025-11-30,HAD,6,Isack,Hadjar,RB F1 Team,6,1:20.603,1:20.350,1:20.114
+2025,23,Qatar Grand Prix,2025-11-30,SAI,55,Carlos,Sainz,Williams,7,1:20.520,1:20.251,1:20.287
+2025,23,Qatar Grand Prix,2025-11-30,ALO,14,Fernando,Alonso,Aston Martin,8,1:20.598,1:20.219,1:20.418
+2025,23,Qatar Grand Prix,2025-11-30,GAS,10,Pierre,Gasly,Alpine F1 Team,9,1:20.681,1:20.324,1:20.477
+2025,23,Qatar Grand Prix,2025-11-30,LEC,16,Charles,Leclerc,Ferrari,10,1:20.564,1:20.343,1:20.561
+2025,23,Qatar Grand Prix,2025-11-30,HUL,27,Nico,Hülkenberg,Sauber,11,1:20.630,1:20.353,
+2025,23,Qatar Grand Prix,2025-11-30,LAW,30,Liam,Lawson,RB F1 Team,12,1:20.539,1:20.433,
+2025,23,Qatar Grand Prix,2025-11-30,BEA,87,Oliver,Bearman,Haas F1 Team,13,1:20.548,1:20.438,
+2025,23,Qatar Grand Prix,2025-11-30,BOR,5,Gabriel,Bortoleto,Sauber,14,1:20.653,1:20.534,
+2025,23,Qatar Grand Prix,2025-11-30,ALB,23,Alexander,Albon,Williams,15,1:20.629,1:20.629,
+2025,23,Qatar Grand Prix,2025-11-30,TSU,22,Yuki,Tsunoda,Red Bull,16,1:20.761,,
+2025,23,Qatar Grand Prix,2025-11-30,OCO,31,Esteban,Ocon,Haas F1 Team,17,1:20.864,,
+2025,23,Qatar Grand Prix,2025-11-30,HAM,44,Lewis,Hamilton,Ferrari,18,1:20.907,,
+2025,23,Qatar Grand Prix,2025-11-30,STR,18,Lance,Stroll,Aston Martin,19,1:21.058,,
+2025,23,Qatar Grand Prix,2025-11-30,COL,43,Franco,Colapinto,Alpine F1 Team,20,1:21.137,,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,VER,3,Max,Verstappen,Red Bull,1,1:22.877,1:22.752,1:22.207
+2025,24,Abu Dhabi Grand Prix,2025-12-07,NOR,1,Lando,Norris,McLaren,2,1:23.178,1:22.804,1:22.408
+2025,24,Abu Dhabi Grand Prix,2025-12-07,PIA,81,Oscar,Piastri,McLaren,3,1:22.605,1:23.021,1:22.437
+2025,24,Abu Dhabi Grand Prix,2025-12-07,RUS,63,George,Russell,Mercedes,4,1:23.247,1:22.730,1:22.645
+2025,24,Abu Dhabi Grand Prix,2025-12-07,LEC,16,Charles,Leclerc,Ferrari,5,1:23.163,1:22.948,1:22.730
+2025,24,Abu Dhabi Grand Prix,2025-12-07,ALO,14,Fernando,Alonso,Aston Martin,6,1:23.071,1:22.861,1:22.902
+2025,24,Abu Dhabi Grand Prix,2025-12-07,BOR,5,Gabriel,Bortoleto,Sauber,7,1:23.374,1:22.874,1:22.904
+2025,24,Abu Dhabi Grand Prix,2025-12-07,OCO,31,Esteban,Ocon,Haas F1 Team,8,1:23.334,1:23.023,1:22.913
+2025,24,Abu Dhabi Grand Prix,2025-12-07,HAD,6,Isack,Hadjar,RB F1 Team,9,1:23.373,1:22.997,1:23.072
+2025,24,Abu Dhabi Grand Prix,2025-12-07,TSU,22,Yuki,Tsunoda,Red Bull,10,1:23.386,1:23.034,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,BEA,87,Oliver,Bearman,Haas F1 Team,11,1:23.254,1:23.041,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,SAI,55,Carlos,Sainz,Williams,12,1:23.187,1:23.042,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,LAW,30,Liam,Lawson,RB F1 Team,13,1:23.265,1:23.077,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,ANT,12,Andrea Kimi,Antonelli,Mercedes,14,1:22.894,1:23.080,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,STR,18,Lance,Stroll,Aston Martin,15,1:23.316,1:23.097,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,HAM,44,Lewis,Hamilton,Ferrari,16,1:23.394,,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,ALB,23,Alexander,Albon,Williams,17,1:23.416,,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,HUL,27,Nico,Hülkenberg,Sauber,18,1:23.450,,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,GAS,10,Pierre,Gasly,Alpine F1 Team,19,1:23.468,,
+2025,24,Abu Dhabi Grand Prix,2025-12-07,COL,43,Franco,Colapinto,Alpine F1 Team,20,1:23.890,,
